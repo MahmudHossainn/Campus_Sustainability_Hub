@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Sustainability Hub - Buy, Sell, Swap Sustainably</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo" onclick="scrollToSection('hero')">
+                    <span class="logo-icon">🌱</span>
+                    <span class="logo-text">Campus Sustainability Hub</span>
+                </div>
+                <nav class="nav-links">
+                    <a href="#hero" onclick="scrollToSection('hero'); return false;">Home</a>
+                    <a href="#features" onclick="scrollToSection('features'); return false;">Features</a>
+                    <a href="#marketplace" onclick="scrollToSection('marketplace'); return false;">Marketplace</a>
+                    <a href="#how-it-works" onclick="scrollToSection('how-it-works'); return false;">How It Works</a>
+                    <button class="btn btn-primary btn-sm" onclick="openEmailPopup()">Get Started</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Campus Sustainability Hub</h1>
+                <h2 class="hero-subtitle">Buy, Sell, Swap Sustainably</h2>
+                <p class="hero-description">Your one-stop marketplace for textbooks, furniture, clothing, and eco-friendly campus life</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-lg" onclick="openEmailPopup()">Get Started</button>
+                    <button class="btn btn-secondary btn-lg" onclick="scrollToSection('marketplace')">Browse Listings</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">What We Offer</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3 class="feature-title">Textbook Rentals &amp; Swaps</h3>
+                    <p class="feature-description">Save money on expensive textbooks. Rent, sell, or trade with verified students.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛋️</div>
+                    <h3 class="feature-title">Furniture &amp; Dorm Essentials</h3>
+                    <p class="feature-description">Find affordable furniture for your dorm. Perfect for move-in and move-out periods.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👕</div>
+                    <h3 class="feature-title">Clothing &amp; Apparel Swap</h3>
+                    <p class="feature-description">Refresh your wardrobe sustainably. Swap clothes and reduce fashion waste.</p>
+                </div>
+                <div class="feature-card coming-soon">
+                    <span class="badge-coming-soon">Coming Soon</span>
+                    <div class="feature-icon">🔧</div>
+                    <h3 class="feature-title">Repair &amp; Reuse Board</h3>
+                    <p class="feature-description">Connect with students who can fix bikes, laptops, and more. Coming Soon!</p>
+                </div>
+                <div class="feature-card coming-soon">
+                    <span class="badge-coming-soon">Coming Soon</span>
+                    <div class="feature-icon">📅</div>
+                    <h3 class="feature-title">Sustainability Events</h3>
+                    <p class="feature-description">Discover local eco-events and volunteer opportunities. Coming Soon!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">Our Mission</h2>
+            <p class="about-text">
+                Campus Sustainability Hub is dedicated to creating a circular economy on campus. 
+                We believe students should have access to affordable essentials while reducing waste 
+                and promoting sustainable living. Through our platform, we're building a community 
+                that values reuse, repair, and responsible consumption.
+            </p>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Sign Up</h3>
+                    <p class="step-description">Verify with your student email to join the community</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Browse or List</h3>
+                    <p class="step-description">Find what you need or post items you want to sell or swap</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Connect</h3>
+                    <p class="step-description">Message other students directly through the platform</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3 class="step-title">Meet &amp; Exchange</h3>
+                    <p class="step-description">Arrange safe on-campus meetups for exchanges</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value">500+</div>
+                    <div class="stat-label">Items Exchanged</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">200+</div>
+                    <div class="stat-label">Active Students</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">5 Tons</div>
+                    <div class="stat-label">CO₂ Saved</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketplace Section -->
+    <section class="marketplace" id="marketplace">
+        <div class="container">
+            <h2 class="section-title">Browse Sample Listings</h2>
+            
+            <!-- Category Filters -->
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="all" onclick="filterByCategory('all')">All</button>
+                <button class="category-tab" data-category="Textbooks" onclick="filterByCategory('Textbooks')">📚 Textbooks</button>
+                <button class="category-tab" data-category="Furniture" onclick="filterByCategory('Furniture')">🛋️ Furniture</button>
+                <button class="category-tab" data-category="Clothing" onclick="filterByCategory('Clothing')">👕 Clothing</button>
+                <button class="category-tab" data-category="Other" onclick="filterByCategory('Other')">🌱 Other</button>
+            </div>
+
+            <div class="marketplace-content">
+                <!-- Sidebar Filters -->
+                <aside class="filters-sidebar">
+                    <h3 class="filters-title">Filters</h3>
+                    
+                    <div class="filter-group">
+                        <h4 class="filter-label">Listing Type</h4>
+                        <label class="checkbox-label">
+                            <input type="checkbox" value="Sell" onchange="applyFilters()" checked>
+                            <span>Sell</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" value="Rent" onchange="applyFilters()" checked>
+                            <span>Rent</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" value="Swap" onchange="applyFilters()" checked>
+                            <span>Swap</span>
+                        </label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4 class="filter-label">Condition</h4>
+                        <label class="checkbox-label">
+                            <input type="checkbox" value="Like New" onchange="applyFilters()" checked>
+                            <span>Like New</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" value="Good" onchange="applyFilters()" checked>
+                            <span>Good</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" value="Fair" onchange="applyFilters()" checked>
+                            <span>Fair</span>
+                        </label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4 class="filter-label">Price Range</h4>
+                        <select class="form-control" onchange="applyFilters()" id="priceFilter">
+                            <option value="all">All Prices</option>
+                            <option value="free">Free</option>
+                            <option value="0-25">$0 - $25</option>
+                            <option value="25-50">$25 - $50</option>
+                            <option value="50-100">$50 - $100</option>
+                        </select>
+                    </div>
+                </aside>
+
+                <!-- Listings Grid -->
+                <div class="listings-grid" id="listingsGrid">
+                    <!-- Listings will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Ready to be part of the change?</h2>
+            <p class="cta-subtitle">Join students across campus making sustainability the norm</p>
+            <button class="btn btn-primary btn-lg" onclick="openEmailPopup()">Get Started</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 class="footer-title">Campus Sustainability Hub</h4>
+                    <p class="footer-text">Building a sustainable campus community, one exchange at a time.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features" onclick="scrollToSection('features'); return false;">Features</a></li>
+                        <li><a href="#marketplace" onclick="scrollToSection('marketplace'); return false;">Marketplace</a></li>
+                        <li><a href="#how-it-works" onclick="scrollToSection('how-it-works'); return false;">How It Works</a></li>
+                        <li><a href="#about" onclick="scrollToSection('about'); return false;">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" title="Instagram">📷</a>
+                        <a href="#" class="social-icon" title="Twitter">🐦</a>
+                        <a href="#" class="social-icon" title="Facebook">📘</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Campus Sustainability Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Email Popup Modal -->
+    <div class="modal-overlay" id="emailModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeEmailPopup()">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <div class="modal-icon">🌱</div>
+                <h3 class="modal-title">Be the First to Know!</h3>
+                <p class="modal-text">Join our waitlist and get notified when we launch. Early subscribers get exclusive benefits!</p>
+                <form class="email-form" id="emailForm" action="https://formspree.io/f/xvgvbyjd" method="POST" onsubmit="submitEmail(event)">
+                    <input 
+                        type="email" 
+                        class="form-control" 
+                        placeholder="Enter your student email" 
+                        id="emailInput"
+                        name="email"
+                        required
+                    >
+                    <input 
+                        type="text" 
+                        class="form-control" 
+                        placeholder="Student ID (optional)" 
+                        id="studentIdInput"
+                        name="student_id"
+                    >
+                    <button type="submit" class="btn btn-primary btn-full-width">Join Waitlist</button>
+                </form>
+                <p class="privacy-note">🔒 We respect your privacy. No spam, ever.</p>
+                <a href="#" class="maybe-later" onclick="closeEmailPopup(); return false;">Maybe later</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
